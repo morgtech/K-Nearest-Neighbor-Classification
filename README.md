@@ -180,8 +180,8 @@ Based on the findings, the following recommendations are proposed:
 ```text
 breast-cancer-knn-classification/
 │
-├── README.md
-├── knn_classification.ipynb
+├── K-Nearest_Neighbor_analysis.ipynb
+├── README.md 
 └── requirements.txt
 ```
 
